@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**sarlab-iiti/sarlab-iiti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Satellite and Aerial Remote Sensing (SAR) Lab — IIT Indore
 
-Here are some ideas to get you started:
+Welcome to the official GitHub repository of the **Satellite and Aerial Remote Sensing (SAR) Lab** at the **Indian Institute of Technology Indore (IIT Indore)**. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our research focuses on Synthetic Aperture Radar (SAR), SAR Tomography (TomoSAR), Interferometric SAR (InSAR), NISAR mission applications, Earth observation, and aerial remote sensing.
+
+## Featured Repositories
+* **[TomoSAR-Processing](https://github.com):** Interactive Jupyter Notebook workflow for Synthetic Aperture Radar Tomography (TomoSAR), combining Python code and mathematical derivations.
+* **[NISAR-Winter-School-2026](https://github.com):** Hands-on tutorials, data download guides, and processing scripts from the NISAR Winter School at IIT Indore.
+
+## Connect With Us
+* **Institution:** Indian Institute of Technology Indore (IITI), Khandwa Road, Simrol, Indore, India
+* **LinkedIn:** [Satellite and Aerial Remote Sensing Lab](https://linkedin.com)
